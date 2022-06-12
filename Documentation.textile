@@ -1,0 +1,10 @@
+Asp projekat - dokumentacija
+
+Tema projekta je online prodavnica.
+Projekat pruza od funkcionalnosti prikaz, kreiranje, izmenu, brisanje korisnika, proizvoda, kategorija proizvoda, porudzbina, korpe, nacina placanja, popusta na proizvode. Takodje i menjanje statusa porudzbine.
+Na endpointima koji menjanju stanje aplikacije obezbedjena je validacija.
+Na endpointima za dohvatanje zapisa obezbedjena je pretraga, i paginacija.
+Dodata je jwt autorizacija i slanje mejlova.
+Autorizacija se vrsi na nivou korisnika i slucaja koriscenja.
+
+
